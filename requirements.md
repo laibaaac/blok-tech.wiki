@@ -1,5 +1,5 @@
 # Requirements List
-## MoSCoW doelen en behoefte van de gebruiker.
+**MoSCoW doelen en behoefte van de gebruiker.**
 
 ### Must haves:
 * kan restaurants filteren
