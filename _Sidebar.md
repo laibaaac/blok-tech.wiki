@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
 * [Requirement list](https://github.com/laibaaac/blok-tech/wiki/Requirement-list)
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Design & Styling](https://github.com/laibaaac/blok-tech/wiki/Design)
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
