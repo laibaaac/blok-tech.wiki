@@ -1,6 +1,6 @@
 ## Concept
-* [Ideas & Concept](https://github.com/laibaaac/blok-tech/wiki/concept#concept)
-* [Job Stories](https://github.com/laibaaac/blok-tech/wiki/Job-Story)
+* [Ideas & Concept](https://github.com/laibaaac/blok-tech.wiki.git)
+* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
