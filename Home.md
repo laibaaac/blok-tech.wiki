@@ -1,4 +1,4 @@
-Heyyy ik ben Laiba Choudhry👋🏽, ik zit in klas 202 Tech 3 
+Heyyy ik ben Laiba Choudhry👋🏽, ik zit in klas 202 Tech-3 
 
 Dit is mijn wiki voor blok tech!
 
