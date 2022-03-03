@@ -9,4 +9,4 @@ Even over mijzelf:
 * Ik ben zelf een beginnend developer, ik vind coderen leuk en ik wil ook later een developer worden.
 * Ik vind blok tech wel pittig, maar ik vind het wel leuk en leerzaam!
 
-Genoeg over mijzelf, kijk maar naar de proces😛
+Genoeg over mijzelf, kijk maar naar het proces😛
