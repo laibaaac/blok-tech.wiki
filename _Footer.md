@@ -1,1 +1,1 @@
-Wiki for Blok Tech | YOUR_NAME | YOUR_CLASS |
+Wiki for Blok Tech | Laiba Choudhry | Tech-3 (klas 202) |
