@@ -1,5 +1,3 @@
-**Concept:**
-
 Het leek mij leuk om een applicatie te maken waar je met restaurants kan matchen op basis van jouw dieet restrictie.
 
 De app werkt als volgt: 
