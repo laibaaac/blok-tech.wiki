@@ -1,6 +1,5 @@
 ## Wireflow 
-eerste versie
-De link: https://miro.com/app/board/uXjVOPIaTv4=/
+Eerste versie de link: https://miro.com/app/board/uXjVOPIaTv4=/
 
 
 Tweede versie
