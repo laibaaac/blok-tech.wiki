@@ -3,7 +3,7 @@
 * [Job Stories](https://github.com/laibaaac/blok-tech/wiki/Job-Story)
 * [Requirement list](https://github.com/laibaaac/blok-tech/wiki/Requirement-list)
 * [Interface](https://github.com/laibaaac/blok-tech/wiki/interface)
-* [Design & Styling]()
+* [Design & Styling](https://github.com/laibaaac/blok-tech/wiki/interface)
 
 ## Configuration
 * [Version Control]()
