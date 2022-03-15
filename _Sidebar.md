@@ -10,7 +10,7 @@
 * [Text Editor](https://github.com/laibaaac/blok-tech/wiki/editor)
 * [Command Line]()
 * [Coding standards]()
-* [Linters]()
+* [Linters](https://github.com/laibaaac/blok-tech/wiki/linters)
 * [Deployment]()
 ## Server-side
 * [Templating engine]()
