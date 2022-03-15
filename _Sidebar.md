@@ -11,7 +11,7 @@
 * [Command Line](https://github.com/laibaaac/blok-tech/wiki/cli)
 * [Coding standards]()
 * [Linters](https://github.com/laibaaac/blok-tech/wiki/linters)
-* [Deployment]()
+* [Deployment](https://github.com/laibaaac/blok-tech/wiki/deployment)
 ## Server-side
 * [Templating engine]()
 * [Database structure]()
