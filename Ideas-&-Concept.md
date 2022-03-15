@@ -14,3 +14,13 @@ Toen kwam ik op het idee om een applicatie te maken waar je met restaurants kan 
 Ik hou zelf om verschillende restaurants / eettenten te bezoeken. 
 Een app die vertelt welke restaurants dichtbij zijn en als ze rekening houden met
 mijn dieetrestricties, zou heel handig zijn voor mensen die ook  verschillende restaurants willen bezoeken.
+
+# Concurrentie onderzoek
+Dit concept bestaat al en ook bestaan er applicaties die al op de markt zijn. 
+Ik ging er onderzoek naar doen, zo kon ik mijn concept ook verder uitwerken. 
+
+Links naar de concurrenten:
+* https://apps.apple.com/nl/app/food-match-find-where-to-eat/id1473298709
+* https://apps.apple.com/us/app/zomato-food-restaurants/id434613896
+* https://apps.apple.com/us/app/tripadvisor-hotels-vacation/id284876795
+
