@@ -8,7 +8,7 @@
 ## Configuration
 * [Version Control]()
 * [Text Editor](https://github.com/laibaaac/blok-tech/wiki/editor)
-* [Command Line]()
+* [Command Line](https://github.com/laibaaac/blok-tech/wiki/cli)
 * [Coding standards]()
 * [Linters](https://github.com/laibaaac/blok-tech/wiki/linters)
 * [Deployment]()
