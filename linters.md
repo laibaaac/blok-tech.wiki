@@ -11,4 +11,5 @@ Ik heb uiteindelijk gekozen voor ESlint, je kan veel over ESlint vinden. Ze hebb
 
 
 Bron: https://en.wikipedia.org/wiki/Lint_%28software%29
+
 https://eslint.org/docs/user-guide/getting-started
