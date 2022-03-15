@@ -6,7 +6,7 @@
 * [Design & Styling](https://github.com/laibaaac/blok-tech/wiki/interface)
 
 ## Configuration
-* [Version Control]()
+* [Version Control](https://github.com/laibaaac/blok-tech/wiki/git#version-control)
 * [Text Editor](https://github.com/laibaaac/blok-tech/wiki/editor)
 * [Command Line](https://github.com/laibaaac/blok-tech/wiki/cli)
 * [Coding standards](https://github.com/laibaaac/blok-tech/wiki/standards)
