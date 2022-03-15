@@ -11,7 +11,7 @@
 * [Command Line]()
 * [Coding standards]()
 * [Linters]()
-* [Deployment](
+* [Deployment]()
 ## Server-side
 * [Templating engine]()
 * [Database structure]()
