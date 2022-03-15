@@ -9,7 +9,7 @@
 * [Version Control]()
 * [Text Editor](https://github.com/laibaaac/blok-tech/wiki/editor)
 * [Command Line](https://github.com/laibaaac/blok-tech/wiki/cli)
-* [Coding standards]()
+* [Coding standards](https://github.com/laibaaac/blok-tech/wiki/standards)
 * [Linters](https://github.com/laibaaac/blok-tech/wiki/linters)
 * [Deployment](https://github.com/laibaaac/blok-tech/wiki/deployment)
 ## Server-side
