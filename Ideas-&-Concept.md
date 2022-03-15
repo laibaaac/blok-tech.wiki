@@ -1,11 +1,7 @@
-Het leek mij leuk om een applicatie te maken waar je met restaurants kan matchen op basis van jouw dieet restrictie.
+# Inleiding
+Voor het blok Tech hebben wij de opdracht gekregen om een eigen matching applicatie te maken. Tijdens elk vak (project tech, front-end development & back-end development) werken we aan de app, de app moet onderdelen bevatten die we tijdens de lessen hebben behandeld.
 
-De app werkt als volgt: 
-Eerst log je in om je gegevens te bewaren, daarna kan je jouw postcode en dieet restricties doorgeven. 
-Hierna krijg je op een map een paar opties te zien, zo kan je op elke restaurant klikken en een kleine beschrijving, telefoonnummer en adres zien. 
-Als je het restaurant goed vindt, kan je het liken en wordt het in je favoriete lijst bewaard. 
 
-Dit is mijn app!
-
-De aankomende weken ga ik dit concept werken, misschien ga ik nog mijn concept een beetje aanpassen. 
-
+# Concept
+Het leek mij leuk om een applicatie te maken waar je met restaurants kan matchen op basis van jouw locatie en dieetrestricties.
+De app werkt als volgt: Eerst log je in om je gegevens te bewaren, daarna kan je jouw locatie en dieetrestricties doorgeven. De restaurants worden dan gefilterd. Je kan zien welke restaurants dichtbij zijn en ook als ze rekening houden met jouw dieetrestricties. Als je een restaurant wilt bezoeken, kan je het liken (op het hartje klikken) en wordt het in je favorietenlijst bewaard.
