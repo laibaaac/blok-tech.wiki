@@ -20,6 +20,4 @@
 * [Component]()
 
 ## Meta 
-* [Feedback]()
-* [Progress]()
 * [Resources]()
