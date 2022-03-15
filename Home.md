@@ -1,4 +1,4 @@
-<img src="../img/banner.png" width="375px" alt="">
+![](https://github.com/laibaaac/blok-tech/blob/main/img/banner.png)
 
 Heyyy ik ben Laiba Choudhry👋🏽, ik zit in klas 202 Tech-3 
 
