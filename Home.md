@@ -1,3 +1,4 @@
+<img src="img/banner.png" width="375px" alt="breakdown van de hele pagina">
 Heyyy ik ben Laiba Choudhry👋🏽, ik zit in klas 202 Tech-3 
 
 Dit is mijn wiki voor blok tech!
