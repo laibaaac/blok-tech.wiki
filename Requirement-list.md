@@ -1,5 +1,5 @@
 # Requirements List
-**MoSCoW doelen en behoefte van de gebruiker.**
+**Aan de hand van de MoSCoW methode heb ik de doelen en behoefte van de gebruikers bepaald.**
 
 ### Must haves:
 * kan restaurants filteren
