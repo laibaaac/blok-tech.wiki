@@ -31,4 +31,5 @@ Bestanden pullen:
 
 Bronnen: 
 https://www.atlassian.com/git/tutorials/what-is-version-control
+
 https://about.gitlab.com/topics/version-control/
