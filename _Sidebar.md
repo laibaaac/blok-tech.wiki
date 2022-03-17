@@ -13,7 +13,7 @@
 * [Linters](https://github.com/laibaaac/blok-tech/wiki/linters)
 * [Deployment](https://github.com/laibaaac/blok-tech/wiki/deployment)
 ## Server-side
-* [Templating engine]()
+* [Templating engine](https://github.com/laibaaac/blok-tech/wiki/templating)
 * [Database structure]()
 ## Client-side
 * [JavaScript concepts]()
