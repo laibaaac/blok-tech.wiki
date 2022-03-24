@@ -20,4 +20,4 @@
 * [Component]()
 
 ## Meta 
-* [Resources]()
+* [Resources](https://github.com/laibaaac/blok-tech/wiki/resources)
