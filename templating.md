@@ -14,44 +14,45 @@ EJS was makkelijk te downloaden, ik voerde de volgende stappen uit:
 * EJS pakket installeren = npm install ejs
 
 Na het installeren kwam EJS in mijn server te staan
-{
-  "name": "blok-tech-",
-  "version": "1.0.0",
-  "description": "like feature",
-  "main": "helloworld.js",
-  "scripts": {
-    "start": "nodemon server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/laibaaac/blok-tech.git"
-  },
-  "author": "laiba choudhry",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/laibaaac/blok-tech/issues"
-  },
-  "homepage": "https://github.com/laibaaac/blok-tech#readme",
-  "dependencies": {
-    "ejs": "^3.1.6",
-    "express": "^4.17.3",
-    "gulp": "^4.0.2",
-    "gulp-concat": "^2.6.1",
-    "haversine": "^1.1.1",
-    "mongodb": "^4.4.1"
-  },
-  "devDependencies": {
-    "eslint": "^8.11.0",
-    "nodemon": "^2.0.15"
-  }
-}
 
-## HTML
-In de HTML komt EJS uiteindelijk zo te staan:
-<% if (user) { %>
-  <h2><%= user.name %></h2>
-<% } %>
+`{`
+  `"name": "blok-tech-",`
+  `"version": "1.0.0",`
+  `"description": "like feature",`
+  `"main": "helloworld.js",`
+  `"scripts": {`
+    `"start": "nodemon server.js",`
+    `"test": "echo \"Error: no test specified\" && exit 1"`
+  `},`
+  `"repository": {`
+    `"type": "git",`
+    `"url": "git+https://github.com/laibaaac/blok-tech.git"`
+  `},`
+  `"author": "laiba choudhry",`
+  `"license": "MIT",`
+  `"bugs": {`
+    `"url": "https://github.com/laibaaac/blok-tech/issues"`
+  `},`
+  `"homepage": "https://github.com/laibaaac/blok-tech#readme",`
+  `"dependencies": {`
+    `"ejs": "^3.1.6",`
+    `"express": "^4.17.3",`
+    `"gulp": "^4.0.2",`
+    `"gulp-concat": "^2.6.1",`
+    `"haversine": "^1.1.1",`
+    `"mongodb": "^4.4.1"`
+  `},`
+  `"devDependencies": {`
+    `"eslint": "^8.11.0",`
+    `"nodemon": "^2.0.15"`
+  `}`
+`}`
+
+`## HTML`
+`In de HTML komt EJS uiteindelijk zo te staan:`
+`<% if (user) { %>`
+  `<h2><%= user.name %></h2>`
+`<% } %>`
 
 
 
