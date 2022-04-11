@@ -50,6 +50,57 @@ Dit heb ik ook voor mijn code gebruikt, verder heb ik het stijlgegeven en kwam i
 
 <img width="385" alt="Schermafbeelding 2022-04-11 om 06 50 18" src="https://user-images.githubusercontent.com/94360732/162667021-cbf35c39-6a6d-49e1-a163-fbe669ac5ae5.png">
 
+### Code 
+
+`const get_meal_btn = document.getElementById("get_meal");`
+`const meal_container = document.getElementById("meal");`
+
+
+
+`//hier begint het`
+
+
+`get_meal_btn.addEventListener('click', () => {`
+
+  `fetch('https://www.themealdb.com/api/json/v1/1/random.php')`
+    `.then(res => res.json())`
+    `.then(res => {`
+      `createMeal(res.meals[0]);`
+    `})`
+    `.catch(e => {`
+      `console.warn(e);`
+    `});`
+`});`
+
+`const createMeal = meal => {`
+	`const ingredients = [];`
+
+	`// Get all ingredients from the object. Up to 20`
+	`for (let i = 1; i <= 20; i++) {`
+		`if (meal[`strIngredient${i}`]) {`
+			`ingredients.push(`
+				``${meal[`strIngredient${i}`]} - ${meal[`strMeasure${i}`]}``
+			`);`
+		`} else {`
+			`// Stop if there are no more ingredients`
+			`break;`
+		`}`
+	`}`
+	`const newInnerHTML = ``
+		`<div class="row">`
+			`<div class="foto">`
+				`<img src="${meal.strMealThumb}" alt="Meal Image">`
+			`</div>`
+			`<div class="columns seven">`
+				`<h4>${meal.strMeal}</h4>`
+			
+			`</div>`
+		`</div>`
+		
+	``;`
+
+	`meal_container.innerHTML = newInnerHTML;`
+`};`
 
 
 
