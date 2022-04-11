@@ -3,9 +3,9 @@ Voor het blok Tech hebben wij de opdracht gekregen om een eigen matching applica
 
 
 # Concept
-Het leek mij leuk om een applicatie te maken waar je met restaurants kan matchen op basis van jouw locatie en dieetrestricties.
+Het leek mij leuk om een applicatie te maken waar je met restaurants kan matchen op basis van jouw locatie.
 
-De app werkt als volgt: Eerst log je in om je gegevens te bewaren, daarna kan je jouw locatie en dieetrestricties doorgeven. De restaurants worden dan gefilterd. Je kan zien welke restaurants dichtbij zijn en ook als ze rekening houden met jouw dieetrestricties. Als je een restaurant wilt bezoeken, kan je het liken (op het hartje klikken) en wordt het in je favorietenlijst bewaard.
+De app werkt als volgt: je logt in, daarna krijg je een formulier te zien die . De restaurants worden dan gefilterd. Je kan zien welke restaurants dichtbij zijn en ook als ze rekening houden met jouw dieetrestricties. Als je een restaurant wilt bezoeken, kan je het liken (op het hartje klikken) en wordt het in je favorietenlijst bewaard.
 
 # Idee
 Hoe ben ik op dit idee gekomen?
