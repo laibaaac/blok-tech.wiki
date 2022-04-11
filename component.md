@@ -20,6 +20,18 @@ Als ik de javascript uitschakel werkt het gewoon als normaal!
 
 <img width="440" alt="Schermafbeelding 2022-04-11 om 06 35 03" src="https://user-images.githubusercontent.com/94360732/162665825-9f4c5e38-72ff-40d0-83c6-db35b2522cd3.png">
 
+code van de pop up:
+
+`const submit = document.querySelector('#Find');`
+
+
+`function melding() {`
+`confirm("Are you sure about this city?");`
+`}`
+
+
+`submit.addEventListener('click' , melding) ;`
+
 
 ## Feature
 Ik wil een matching app maken, je matcht met restaurants die in dezelfde stad bevinden als jij. Ook geef ik de mogelijkheid om een nieuwe restaurant toe te voegen, zo kunnen restaurants zelf inschrijven om op mijn website vertoond te worden. 
@@ -29,8 +41,15 @@ Nu is mijn feature filteren (op locatie) en het zetten van nieuwe restaurants in
 
 
 
-## Web Api's
-Ik kwam er eerst neit 
+## Api
+Ik wou eerst een api gebruiken waar ik met locatie kan filteren, maar voor de meeste api's moet je een api key hebben en om die api key te maken moet je een betalingsmethode doorgeven. Dit ging dus niet werken. 
+
+Ik had uiteindelijk een api gevonden waar je random maaltijden kan krijgen, zo heb ik een random meal generator gemaakt. 
+Dit is de api: https://www.freecodecamp.org/news/creating-a-random-meal-generator/
+Dit heb ik ook voor mijn code gebruikt, verder heb ik het stijlgegeven en kwam ik op dit uit!
+
+<img width="385" alt="Schermafbeelding 2022-04-11 om 06 50 18" src="https://user-images.githubusercontent.com/94360732/162667021-cbf35c39-6a6d-49e1-a163-fbe669ac5ae5.png">
+
 
 
 
