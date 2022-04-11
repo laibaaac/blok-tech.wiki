@@ -16,7 +16,6 @@
 * [Templating engine](https://github.com/laibaaac/blok-tech/wiki/templating)
 * [Database structure]()
 ## Client-side
-* [JavaScript concepts]()
 * [Component](https://github.com/laibaaac/blok-tech/wiki/component)
 
 ## Meta 
