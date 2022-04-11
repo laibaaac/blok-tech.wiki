@@ -55,11 +55,6 @@ Dit heb ik ook voor mijn code gebruikt, verder heb ik het stijlgegeven en kwam i
 `const get_meal_btn = document.getElementById("get_meal");`
 `const meal_container = document.getElementById("meal");`
 
-
-
-`//hier begint het`
-
-
 `get_meal_btn.addEventListener('click', () => {`
 
   `fetch('https://www.themealdb.com/api/json/v1/1/random.php')`
