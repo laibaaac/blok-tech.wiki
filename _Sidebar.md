@@ -17,7 +17,7 @@
 * [Database structure]()
 ## Client-side
 * [JavaScript concepts]()
-* [Component]()
+* [Component](https://github.com/laibaaac/blok-tech/wiki/component)
 
 ## Meta 
 * [Resources](https://github.com/laibaaac/blok-tech/wiki/resources)
