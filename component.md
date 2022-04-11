@@ -9,18 +9,28 @@ Eerst begreep ik niet wat een progressive enhancement precies is. Ik heb onderzo
 
 Bij een Progressive enhancement maak je gebruik van client side javascript. Dit betekent dat website op oude web browsers zonder javascript kunnen werken, omdat het bijvoorbeeld niet ondersteund wordt. Met een progressive enhancement verhoog ik de gebruikerservaring in nieuwe browsers. 
 
+Ik had eerst voor mijn progressive enhancement het ophalen van je locatie en zonder javascript kan je het handmatig in een input veld invoeren. Ik ben jammer genoeg niet verder gegaan met dit enhancement, het was moeilijk te implementeren. Ik zou voor dit een web api gebruiken genaamd geolocation, zo haal je de longitude en latitude van de gebruiker op, om deze om te zetten naar bijvoorbeeld stad moet je reverse geocoding gebruiken. Dit was te ingewikkeld voor mij😅
+
+Mijn nieuwe progressive enhancement is een confirm pop up, ik heb het op 2 formulieren toegepast. Bij de eerste formulier heb ik een pop up geplaatst via javascript, wanneer je een stad selecteert, wordt er gevraagd als de gebruiker zeker is van zijn code. 
+Bij de tweede formulier kan je een restaurant zelf doorgeven, daar heb ik een pop up gezet dat het succesvol toegevoegd is.
+Als ik de javascript uitschakel werkt het gewoon als normaal!
+
+<img width="440" alt="Schermafbeelding 2022-04-11 om 06 34 35" src="https://user-images.githubusercontent.com/94360732/162665792-a1e0cf56-728a-4b23-a8fb-eb5565837b5a.png">
+
+
+<img width="440" alt="Schermafbeelding 2022-04-11 om 06 35 03" src="https://user-images.githubusercontent.com/94360732/162665825-9f4c5e38-72ff-40d0-83c6-db35b2522cd3.png">
+
 
 ## Feature
 Ik wil een matching app maken, je matcht met restaurants die in dezelfde stad bevinden als jij. Ook geef ik de mogelijkheid om een nieuwe restaurant toe te voegen, zo kunnen restaurants zelf inschrijven om op mijn website vertoond te worden. 
 
 Ik wou eerst de restaurants liken en disliken (feature), maar ik vond die heel moeilijk om uit te voeren. 
-Nu is mijn feature filteren (op locatie) en het zetten van nieuwe restaurants in mijn database. 
-
-
+Nu is mijn feature filteren (op locatie) en het zetten van nieuwe restaurants in mijn database. Bij beide features heb ik een progressive enhancement gezet. 
 
 
 
 ## Web Api's
+Ik kwam er eerst neit 
 
 
 
