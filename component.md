@@ -20,7 +20,7 @@ Als ik de javascript uitschakel werkt het gewoon als normaal!
 
 <img width="440" alt="Schermafbeelding 2022-04-11 om 06 35 03" src="https://user-images.githubusercontent.com/94360732/162665825-9f4c5e38-72ff-40d0-83c6-db35b2522cd3.png">
 
-code van de pop up:
+### Code
 
 `const submit = document.querySelector('#Find');`
 
